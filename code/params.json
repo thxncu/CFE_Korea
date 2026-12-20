@@ -1,0 +1,27 @@
+{
+  "_note": "All values read from source documents in the project data archive unless marked. Units KRW/kWh unless stated. Price level 2025.",
+  "retail_tariff": {
+    "plan": "Industrial (Eul), high-voltage A, choice III; rows summer/spring-autumn/winter, columns off-peak/mid/peak",
+    "base_2023_01": {"III": [[78.4, 131.6, 201.9], [78.4, 100.5, 124.2], [85.7, 131.8, 178.7]],
+                      "II": [[79.3, 132.2, 214.3], [79.3, 101.8, 132.5], [86.3, 132.4, 189.9]]},
+    "uniform_increments": [["2023-05-16", 8.0], ["2023-11-09", 14.7], ["2024-10-24", 31.6]],
+    "climate_charge": 9.0,
+    "fuel_adjustment": 5.0,
+    "source": "C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+  },
+  "solar_ppa_energy": {"2023": 151.497, "2024": 155.269, "2025": 154.664, "source": "E4 KEA fixed-price solar auctions, capacity-weighted award averages (SMP+1REC)"},
+  "wind_ppa_energy": {"2023": 167.78, "2024": 165.143, "2025": 163.846, "source": "Onshore wind auction price ceilings (SMP + 1 REC): 2025 from Korea Energy Agency notice 2025-18 of 17 November 2025; 2023 and 2024 from the Ministry of Trade, Industry and Energy press release of 25 October 2024 (167,778 and 165,143 KRW/MWh; the 2023 value is entered rounded to 167.78)"},
+  "uplift": {"2023": 7.25, "2024": 9.68, "2025": 10.17, "segments": [["2022-07-01", 4.73], ["2023-07-01", 9.73], ["2024-07-01", 9.63], ["2025-05-01", 11.10], ["2025-07-01", 10.22]], "source": "D7 KPX direct-PPA uplift notices"},
+  "trading_fee": {"2023": 0.0, "2024": 0.0, "2025": 0.04, "source": "D7: waived to 2025-08-31, 0.1193 afterwards"},
+  "network_usage": {"generation_transmission": 1.92, "demand_transmission": 1.42, "distribution_hv": 3.05, "source": "D3 KEPCO network rules, Tables 1-2 and Annex 17 (type 7: HV distribution to HV distribution, different substations, non-metropolitan)"},
+  "network_basic_generation_krw_per_kw_month": 667.36,
+  "network_basic_waiver_from": "2023-12-28",
+  "loss_rate": 0.0352,
+  "green_premium": {"2023": 10.955, "2024": 10.321, "2025": 10.272, "collection_fee": 0.05, "source": "E1 KEPCO auction results, volume-weighted over rounds with published results"},
+  "rec_corporate": {"2023": 75.732, "2024": 79.671, "2025": 76.301, "source": "E3 KEA corporate REC platform"},
+  "rec_spot": {"2023": 73.781, "2024": 76.603, "2025": 72.012, "source": "E2 KPX REC spot market, mainland volume-weighted (KRW/REC /1000)"},
+  "storage": {"capex_krw_per_usable_kwh": 336800, "capex_basis": "Gwangyang BESS 194 bn KRW, 99.75 MW / 750 MWh installed, 6 h contract on 96 MW = 576 MWh usable (E6)",
+               "low_ember_usd_per_kwh": 125, "high_atb_6h_usd2022_per_kwh": 392.3, "fx_2025": 1422.22, "us_cpi_2025_over_2022": 1.1001,
+               "fom_fraction": 0.0231, "life": 15, "rte": 0.85, "duration": 6, "discount": 0.045},
+  "solar_cf_mean": 0.144
+}

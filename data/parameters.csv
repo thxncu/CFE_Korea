@@ -1,0 +1,67 @@
+group,item,period,value,unit,source
+retail_tariff,"energy charge, choice III, summer (Jun-Aug), off-peak",from 2023-01-01,78.4,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice III, summer (Jun-Aug), mid-load",from 2023-01-01,131.6,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice III, summer (Jun-Aug), peak",from 2023-01-01,201.9,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice III, spring-autumn (Mar-May, Sep-Oct), off-peak",from 2023-01-01,78.4,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice III, spring-autumn (Mar-May, Sep-Oct), mid-load",from 2023-01-01,100.5,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice III, spring-autumn (Mar-May, Sep-Oct), peak",from 2023-01-01,124.2,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice III, winter (Nov-Feb), off-peak",from 2023-01-01,85.7,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice III, winter (Nov-Feb), mid-load",from 2023-01-01,131.8,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice III, winter (Nov-Feb), peak",from 2023-01-01,178.7,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, summer (Jun-Aug), off-peak",from 2023-01-01,79.3,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, summer (Jun-Aug), mid-load",from 2023-01-01,132.2,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, summer (Jun-Aug), peak",from 2023-01-01,214.3,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, spring-autumn (Mar-May, Sep-Oct), off-peak",from 2023-01-01,79.3,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, spring-autumn (Mar-May, Sep-Oct), mid-load",from 2023-01-01,101.8,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, spring-autumn (Mar-May, Sep-Oct), peak",from 2023-01-01,132.5,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, winter (Nov-Feb), off-peak",from 2023-01-01,86.3,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, winter (Nov-Feb), mid-load",from 2023-01-01,132.4,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,"energy charge, choice II, winter (Nov-Feb), peak",from 2023-01-01,189.9,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,uniform increase of energy charges (cumulative),from 2023-05-16,8.0,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,uniform increase of energy charges (cumulative),from 2023-11-09,14.7,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,uniform increase of energy charges (cumulative),from 2024-10-24,31.6,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,climate and environment charge,2023-2025,9.0,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+retail_tariff,fuel cost adjustment,2023-2025,5.0,KRW/kWh,"C1 KEPCO tariff books 2023-01-01, 2023-05-16, 2023-11-09, 2024-10-24, 2025-04-01; C3 quarterly fuel-adjustment notices"
+solar_ppa_energy,"solar contract price (fixed-price auction award, capacity-weighted)",2023,151.497,KRW/kWh,"E4 KEA fixed-price solar auctions, capacity-weighted award averages (SMP+1REC)"
+solar_ppa_energy,"solar contract price (fixed-price auction award, capacity-weighted)",2024,155.269,KRW/kWh,"E4 KEA fixed-price solar auctions, capacity-weighted award averages (SMP+1REC)"
+solar_ppa_energy,"solar contract price (fixed-price auction award, capacity-weighted)",2025,154.664,KRW/kWh,"E4 KEA fixed-price solar auctions, capacity-weighted award averages (SMP+1REC)"
+wind_ppa_energy,onshore wind contract price (auction price ceiling),2023,167.78,KRW/kWh,"Onshore wind auction price ceilings (SMP + 1 REC): 2025 from Korea Energy Agency notice 2025-18 of 17 November 2025; 2023 and 2024 from the Ministry of Trade, Industry and Energy press release of 25 October 2024 (167,778 and 165,143 KRW/MWh; the 2023 value is entered rounded to 167.78)"
+wind_ppa_energy,onshore wind contract price (auction price ceiling),2024,165.143,KRW/kWh,"Onshore wind auction price ceilings (SMP + 1 REC): 2025 from Korea Energy Agency notice 2025-18 of 17 November 2025; 2023 and 2024 from the Ministry of Trade, Industry and Energy press release of 25 October 2024 (167,778 and 165,143 KRW/MWh; the 2023 value is entered rounded to 167.78)"
+wind_ppa_energy,onshore wind contract price (auction price ceiling),2025,163.846,KRW/kWh,"Onshore wind auction price ceilings (SMP + 1 REC): 2025 from Korea Energy Agency notice 2025-18 of 17 November 2025; 2023 and 2024 from the Ministry of Trade, Industry and Energy press release of 25 October 2024 (167,778 and 165,143 KRW/MWh; the 2023 value is entered rounded to 167.78)"
+uplift,"direct-PPA market uplift, year mean",2023,7.25,KRW/kWh,D7 KPX direct-PPA uplift notices
+uplift,"direct-PPA market uplift, year mean",2024,9.68,KRW/kWh,D7 KPX direct-PPA uplift notices
+uplift,"direct-PPA market uplift, year mean",2025,10.17,KRW/kWh,D7 KPX direct-PPA uplift notices
+trading_fee,"direct-PPA trading fee, year mean",2023,0.0,KRW/kWh,"D7: waived to 2025-08-31, 0.1193 afterwards"
+trading_fee,"direct-PPA trading fee, year mean",2024,0.0,KRW/kWh,"D7: waived to 2025-08-31, 0.1193 afterwards"
+trading_fee,"direct-PPA trading fee, year mean",2025,0.04,KRW/kWh,"D7: waived to 2025-08-31, 0.1193 afterwards"
+green_premium,"Green Premium price, volume-weighted",2023,10.955,KRW/kWh,"E1 KEPCO auction results, volume-weighted over rounds with published results"
+green_premium,"Green Premium price, volume-weighted",2024,10.321,KRW/kWh,"E1 KEPCO auction results, volume-weighted over rounds with published results"
+green_premium,"Green Premium price, volume-weighted",2025,10.272,KRW/kWh,"E1 KEPCO auction results, volume-weighted over rounds with published results"
+rec_corporate,corporate REC platform price,2023,75.732,KRW/kWh,E3 KEA corporate REC platform
+rec_corporate,corporate REC platform price,2024,79.671,KRW/kWh,E3 KEA corporate REC platform
+rec_corporate,corporate REC platform price,2025,76.301,KRW/kWh,E3 KEA corporate REC platform
+rec_spot,"REC spot price, mainland volume-weighted (per MWh-equivalent REC)",2023,73.781,KRW/kWh,"E2 KPX REC spot market, mainland volume-weighted (KRW/REC /1000)"
+rec_spot,"REC spot price, mainland volume-weighted (per MWh-equivalent REC)",2024,76.603,KRW/kWh,"E2 KPX REC spot market, mainland volume-weighted (KRW/REC /1000)"
+rec_spot,"REC spot price, mainland volume-weighted (per MWh-equivalent REC)",2025,72.012,KRW/kWh,"E2 KPX REC spot market, mainland volume-weighted (KRW/REC /1000)"
+uplift,"direct-PPA market uplift, unit price in force",from 2022-07-01,4.73,KRW/kWh,D7 KPX direct-PPA uplift notices
+uplift,"direct-PPA market uplift, unit price in force",from 2023-07-01,9.73,KRW/kWh,D7 KPX direct-PPA uplift notices
+uplift,"direct-PPA market uplift, unit price in force",from 2024-07-01,9.63,KRW/kWh,D7 KPX direct-PPA uplift notices
+uplift,"direct-PPA market uplift, unit price in force",from 2025-05-01,11.1,KRW/kWh,D7 KPX direct-PPA uplift notices
+uplift,"direct-PPA market uplift, unit price in force",from 2025-07-01,10.22,KRW/kWh,D7 KPX direct-PPA uplift notices
+green_premium,collection fee,2023-2025,0.05,KRW/kWh,"E1 KEPCO auction results, volume-weighted over rounds with published results"
+network,"network usage charge, generation transmission",2023-2025,1.92,KRW/kWh,"D3 KEPCO network rules, Tables 1-2 and Annex 17 (type 7: HV distribution to HV distribution, different substations, non-metropolitan)"
+network,"network usage charge, demand transmission",2023-2025,1.42,KRW/kWh,"D3 KEPCO network rules, Tables 1-2 and Annex 17 (type 7: HV distribution to HV distribution, different substations, non-metropolitan)"
+network,"network usage charge, distribution hv",2023-2025,3.05,KRW/kWh,"D3 KEPCO network rules, Tables 1-2 and Annex 17 (type 7: HV distribution to HV distribution, different substations, non-metropolitan)"
+network,basic network charge on generation capacity above billed demand,from 2023-12-28,667.36,KRW/kW-month,"D3 KEPCO network rules, Tables 1-2 and Annex 17 (type 7: HV distribution to HV distribution, different substations, non-metropolitan)"
+network,transmission and distribution loss rate,2023-2025,0.0352,fraction,D3 KEPCO network rules
+storage,"storage capital cost, main case",2025,336800.0,KRW per usable kWh,"Gwangyang BESS 194 bn KRW, 99.75 MW / 750 MWh installed, 6 h contract on 96 MW = 576 MWh usable (E6)"
+storage,"storage capital cost, low case (Ember 2025)",2025,125.0,USD/kWh,see item
+storage,"storage capital cost, high case (NREL ATB 2024, 6 h, 2025, moderate)",2025,392.3,USD(2022)/kWh,see item
+storage,"exchange rate, 2025 mean",2025,1422.22,KRW/USD,see item
+storage,US CPI 2025 / 2022,2025,1.1001,ratio,see item
+storage,"fixed O&M (ATB 2024: 54.27 / 2,353.9 USD/kW, 6 h, 2025)",2025,0.0231,fraction of capital cost per year,see item
+storage,economic life,2025,15.0,years,see item
+storage,round-trip efficiency,2025,0.85,fraction,see item
+storage,energy-to-power ratio,2025,6.0,hours,see item
+storage,"real discount rate (MOEF Directive 790, Art. 55)",2025,0.045,fraction per year,see item
+solar,mean solar capacity factor used to scale provincial profiles,2023-2025,0.144,fraction,A2/A3 KPX market data

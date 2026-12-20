@@ -1,0 +1,7 @@
+{
+ "missing_hours": {
+  "wind": 0,
+  "solar": 0
+ },
+ "overlap_hours": 0
+}
